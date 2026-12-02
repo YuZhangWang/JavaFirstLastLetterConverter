@@ -30,7 +30,7 @@
 | 原始目录 | `Java/34FirstLastLetterConverter` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaFirstLastLetterConverter`](https://github.com/YuZhangWang/JavaFirstLastLetterConverter) |
-| 配套博客 | [First Last Letter Converter](https://yuzhang.wang/project-java-first-last-letter-converter/) |
+| 配套博客 | [First Last Letter Converter](https://yuzhang.wang/270-java-first-last-letter-converter/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ String InputText;
 
 ## 相关文章
 
-- 博客文章：[First Last Letter Converter](https://yuzhang.wang/project-java-first-last-letter-converter/)
+- 博客文章：[First Last Letter Converter](https://yuzhang.wang/270-java-first-last-letter-converter/)
 - GitHub 仓库：[JavaFirstLastLetterConverter](https://github.com/YuZhangWang/JavaFirstLastLetterConverter)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
